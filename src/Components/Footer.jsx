@@ -81,7 +81,7 @@ export default function Footer() {
         </div>
               <div className="flex items-end justify-center w-full ">
            <div className="w-full p-4 text-center border-t border-headingColor ">
-           <p className="text-headingColor">Copyright&#169; 2024 by Shaikh Zaeem Zahid</p>
+           <p className="text-headingColor">Copyright&#169; 2024 by Muhammad Shawaiz</p>
            </div>
         </div>
         
